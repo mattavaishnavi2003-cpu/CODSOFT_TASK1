@@ -6,6 +6,9 @@
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     scroll-behavior: smooth;
 }
+#about p {
+    margin-bottom: 24px;
+}
 
 body {
     color: #333;
